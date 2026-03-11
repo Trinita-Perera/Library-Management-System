@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|c:\\users\\sanch\\source\\repos\\good book library management system\\good book library management system\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\add books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\add books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\signup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\view members.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\view members.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\view members.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\view members.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\add books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\add books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\issued_books_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\issued_books_report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\return books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\return books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\good book library management system\\return books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5325AC47-B040-40F9-AD60-E3F5E06D3142}|Good Book Library Management System\\Good Book Library Management System.csproj|solutionrelative:good book library management system\\return books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignUp.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\SignUp.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\SignUp.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\SignUp.cs [Design]",
+              "RelativeToolTip": "Good Book Library Management System\\SignUp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T11:48:13.861Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Add Books.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Add Books.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\Add Books.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Add Books.cs [Design]",
+              "RelativeToolTip": "Good Book Library Management System\\Add Books.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T06:33:51.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "View Members.cs",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\View Members.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\View Members.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\View Members.cs",
+              "RelativeToolTip": "Good Book Library Management System\\View Members.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAA2wGoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T11:40:50.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignUp.cs",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\SignUp.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\SignUp.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\SignUp.cs",
+              "RelativeToolTip": "Good Book Library Management System\\SignUp.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAowAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T11:48:15.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Good Book Library Management System\\Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T06:09:57.45Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Dashboard.cs",
+              "RelativeToolTip": "Good Book Library Management System\\Dashboard.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAawBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T06:10:08.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "View Members.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\View Members.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\View Members.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\View Members.cs [Design]",
+              "RelativeToolTip": "Good Book Library Management System\\View Members.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T11:40:17.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Issued_Books_report.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Issued_Books_report.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\Issued_Books_report.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Issued_Books_report.cs [Design]",
+              "RelativeToolTip": "Good Book Library Management System\\Issued_Books_report.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T06:14:29.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Return Books.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Return Books.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\Return Books.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Return Books.cs [Design]",
+              "RelativeToolTip": "Good Book Library Management System\\Return Books.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T11:35:53.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Add Books.cs",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Add Books.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\Add Books.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Add Books.cs",
+              "RelativeToolTip": "Good Book Library Management System\\Add Books.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA5wBwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T06:33:55.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Return Books.cs",
+              "DocumentMoniker": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Return Books.cs",
+              "RelativeDocumentMoniker": "Good Book Library Management System\\Return Books.cs",
+              "ToolTip": "C:\\Users\\sanch\\source\\repos\\Good Book Library Management System\\Good Book Library Management System\\Return Books.cs",
+              "RelativeToolTip": "Good Book Library Management System\\Return Books.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwBoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-18T11:35:56.855Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
